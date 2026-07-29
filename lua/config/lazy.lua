@@ -18,6 +18,11 @@ require("lazy").setup({
   spec = {
     -- add LazyVim and import its plugins
     { "LazyVim/LazyVim", import = "lazyvim.plugins" },
+    -- C/C++ LSP support via clangd (uses .clangd at project root)
+    { import = "lazyvim.plugins.extras.lang.clangd" },
+
+    -- CMake support (syntax highlighting, LSP)
+    { import = "lazyvim.plugins.extras.lang.cmake" },
     -- import/override with your plugins
     { import = "plugins" },
   },

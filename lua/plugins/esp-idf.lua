@@ -1,13 +1,8 @@
 return {
-  -- C/C++ LSP support via clangd (uses .clangd at project root)
-  { import = "lazyvim.plugins.extras.lang.clangd" },
-
-  -- CMake support (syntax highlighting, LSP)
-  { import = "lazyvim.plugins.extras.lang.cmake" },
 
   -- Ensure tools are installed via Mason
   {
-    "williamboman/mason.nvim",
+    "mason-org/mason.nvim",
     opts = function(_, opts)
       vim.list_extend(opts.ensure_installed or {}, {
         "clangd",
